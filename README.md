@@ -1,6 +1,6 @@
 # Umang Jain
 
-I study AI at Amity University Noida and build projects in machine learning and web development. I’m looking for an internship in AI/ML or data science.
+I build projects in machine learning and web development. I’m looking for an internship in AI/ML or data science.
 
 ## Selected projects
 
