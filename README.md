@@ -1,6 +1,8 @@
 # Umang Jain
 
-I build projects in machine learning and web development. I’m looking for an internship in AI/ML or data science.
+I build web apps and work on speech recognition. Two of my recent projects grew out of a question about how much a device can do with audio on its own. With Vaani, I’ve been working on getting an ESP32 to recognize a wake word. With iTantra, I’ve been exploring how to translate speech on an Android phone while it’s offline.
+
+I also like working on the parts of a web app you only notice when they go wrong. For Last Pair, a sneaker storefront, that meant figuring out what should happen when two people try to buy the last pair at the same time.
 
 ## Selected projects
 
